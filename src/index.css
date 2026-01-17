@@ -1,0 +1,132 @@
+main{
+    display: flex;
+    gap: 15px;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+    text-align: center;
+    transition: all .5s ease;
+    padding: 25px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    border: 1px solid #fff;
+}
+
+a:hover{
+    border: none;
+    background-color: #555;
+}
+
+body{
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+    overflow: hidden;
+    margin: 0;
+    padding: 10px;
+}
+
+button{
+    cursor: pointer;
+    border: none;
+    padding: 10px;
+    border-radius: 50%;
+    font-size: 16px;
+    color: #fff;
+    background-color: #333;
+}
+
+/* classe css utiliser dans les composants du dossier pages */
+.container{
+    padding: 0 20px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+
+
+.titleLink{
+    align-items: center;
+    font-weight: bold;
+    display: flex;
+    font-size: 24px;
+    padding-bottom: 10px;
+    gap: 10px;
+    border-bottom: 1px solid #ccc;
+    color: #333;
+}
+
+/* css pour la page erreur 404 */
+
+.notfound-container {
+    height: 97vh;
+    width: 100%;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at top, #1f4037, #000);
+    overflow: hidden;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Glass effect */
+.glass-card {
+    padding: 50px 60px;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    animation: float 4s ease-in-out infinite;
+}
+
+/* Floating animation */
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0); }
+}
+
+/* Animated 404 */
+.glitch {
+    font-size: 8rem;
+    margin: 0;
+    font-weight: 800;
+    color: #fff;
+    position: relative;
+    animation: pulse 2s infinite;
+}
+
+/* Subtle glow */
+@keyframes pulse {
+    0% { text-shadow: 0 0 10px rgba(0,255,255,0.3); }
+    50% { text-shadow: 0 0 25px rgba(0,255,255,0.6); }
+    100% { text-shadow: 0 0 10px rgba(0,255,255,0.3); }
+}
+
+.glass-card p {
+    color: #eee;
+    margin: 15px 0 30px;
+    font-size: 1.1rem;
+}
+
+/* Button */
+.home-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background: linear-gradient(135deg, #00f2fe, #4facfe);
+    color: #000;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.home-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 30px rgba(79, 172, 254, 0.6);
+}

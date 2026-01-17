@@ -1,0 +1,30 @@
+.container{
+    position: sticky;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+    width: 50px;
+    height: 97vh;
+    padding: 0 20px;
+    border-radius: 10px;
+    background-color: #333;
+    color: #fff;
+}
+
+.container h2{
+    font-family: 'Matura MT Script Capitals';
+    text-align: center;
+    width: 100%;
+    font-size: 25px;
+    border-bottom: 1px solid #555;
+}
+
+nav{
+    color: #fff ;
+}
+
+.navbar{
+    display: flex;
+    flex-direction: column;
+}

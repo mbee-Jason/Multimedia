@@ -1,0 +1,22 @@
+.content{
+    min-height: 50px;
+    margin-top: 15px;
+    font-size: 16px;
+    padding: 15px;
+    line-height: 1.5;
+    margin-top: 25px;
+    color: #555;
+    background-color: #e4e4e4;
+}
+
+.window{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50%;
+    margin-top: 20px;
+    border-radius: 8px;
+    border: 2px solid #ccc;
+    background-color: #f9f9f9;
+    color: #555;
+}

@@ -1,0 +1,86 @@
+.imageForm{
+    display: flex;
+    align-items: start  ;
+    justify-content: start;
+    width: 96%;
+    gap: 15px;
+    margin-bottom: 10px;
+    /* border: 1px solid #e60808; */
+}
+
+.imageForm input{
+    outline: none;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: calc(100% / 3);
+}
+
+.buttonSubmit{
+    cursor: pointer;
+    border: none;
+    width: calc(100% / 3);
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #333;
+    transition: background-color 0.3s ease;
+}
+
+.imageContainer{
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    overflow-y: scroll;
+    flex-wrap: wrap;
+    padding: 5px;
+    width: 95%;
+    height: 465px;
+    /* border-top: 1px solid #000; */
+}
+
+.imageContent{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: 5px;
+    /* border: 1px solid #e60808; */
+}
+
+
+.imageContent img{
+    object-fit: cover;
+    width: 300px;
+    height: 300px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+    
+.buttonDelete{
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    cursor: pointer;
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+    font-size: 14px;
+    color: #fff;
+    background-color: #ff0000a8;
+    transition: background-color 0.3s ease;
+}
+
+.imageContent h5{
+    position: absolute;
+    text-align: center;
+    text-wrap: wrap;
+    margin: 0;
+    bottom: 0;
+    width: 100%;
+    font-size: 18px;
+    background-color: #ffffff8a;
+    color: #333;
+}
